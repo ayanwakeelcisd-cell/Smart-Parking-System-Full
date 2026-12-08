@@ -1,0 +1,35 @@
+# Virtual environment
+venv/
+
+# Database (contains local session data)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+
+# Detection output images (generated at runtime)
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# YOLO model weights (if large >100MB, host separately)
+*.pt
+
+# PaddleOCR cache
+.paddlex/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment variables
+.env
